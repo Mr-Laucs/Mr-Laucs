@@ -1,12 +1,16 @@
-# `laucs@github`
+<div align="center">
+  <h1><code>laucs@github</code></h1>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=5355FF&center=true&vCenter=true&width=600&lines=hey%2C+I'm+Laucs.;developer%2C+builder%2C+professional+bug+creator.;magic+powers%2C+do+your+stuff..." alt="typing intro" />
-</p>
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=20&amp;duration=3000&amp;pause=1000&amp;color=5355FF&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=hey%2C+I%27m+Laucs.;developer%2C+builder%2C+professional+bug+creator.;magic+powers%2C+do+your+stuff..."
+    alt="Animated typing intro: hey, I'm Laucs; developer, builder, professional bug creator; magic powers, do your stuff..."
+    width="600"
+  />
 
-<p align="center">
-  <code>developer</code> · <code>learning by building</code> · <code>probably debugging something</code>
-</p>
+  <p>
+    <code>developer</code> · <code>learning by building</code> · <code>probably debugging something</code>
+  </p>
+</div>
 
 ---
 
@@ -21,7 +25,7 @@ currently:
   - learning HTML and accessibility
 ```
 
-i like making things, experimenting with code, and turning random ideas into actual projects. still learning, still building, still breaking stuff.
+I like making things, experimenting with code, and turning random ideas into actual projects. Still learning, still building, still breaking stuff.
 
 ### `~/projects`
 
@@ -29,32 +33,35 @@ i like making things, experimenting with code, and turning random ideas into act
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/kobi-labs">Kobi</a></h3>
-      <p>a conversational AI companion running on our own models.</p>
-      <code>Go</code>
+      <p>A conversational AI companion running on our own models.</p>
+      <p><code>Go</code></p>
     </td>
     <td width="50%" valign="top">
       <h3>Web development</h3>
-      <p>building responsive frontends and backends, one project at a time.</p>
-      <code>Next.js</code> <code>React</code>
+      <p>Building responsive frontends and backends, one project at a time.</p>
+      <p><code>Next.js</code> <code>React</code></p>
     </td>
   </tr>
 </table>
 
 ### `~/toolkit`
 
-<p>
-  <img src="https://skillicons.dev/icons?i=go,py,html,css,js,ts,react,nextjs,blender,git,github,vscode&theme=dark&perline=6" alt="technologies" />
-</p>
+<div align="center">
+  <img
+    src="https://skillicons.dev/icons?i=go,py,html,css,js,ts,react,nextjs,blender,git,github,vscode&amp;theme=dark&amp;perline=6"
+    alt="Go, Python, HTML, CSS, JavaScript, TypeScript, React, Next.js, Blender, Git, GitHub, and VS Code"
+  />
+</div>
 
 ### `~/learning`
 
-- [ ] write cleaner HTML
-- [ ] improve web accessibility
-- [ ] get better at frontend development
-- [ ] build cool stuff that actually works
+- [ ] Write cleaner HTML
+- [ ] Improve web accessibility
+- [ ] Get better at frontend development
+- [ ] Build cool stuff that actually works
 
 ---
 
-<p align="center">
-  <code>made with curiosity and probably a few bugs.</code>
-</p>
+<div align="center">
+  <p><code>made with curiosity and probably a few bugs.</code></p>
+</div>
